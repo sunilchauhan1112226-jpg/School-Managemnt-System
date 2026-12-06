@@ -5,7 +5,7 @@ A Laravel-based school website and management portal for **East West Point Engli
 > **Project folder:** `ewpes/`  
 > **School:** East West Point English School  
 > **Location:** Itahari-20, Sunsari, Koshi Province, Nepal  
-> **Public website:** https://ewpes.edu.np
+> **Public website:** https://localhost:8000
 
 ---
 
